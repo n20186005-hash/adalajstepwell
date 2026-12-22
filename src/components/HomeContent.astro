@@ -137,6 +137,21 @@ const navHref: Record<string, string> = {
       </div>
     </section>
 
+    {locale === 'en' && (
+      <section class="section" aria-labelledby="tour-heading">
+        <div class="shell">
+          <article class="card">
+            <span class="eyebrow">Optional guided tour</span>
+            <h2 id="tour-heading">Ahmedabad city tour including Adalaj</h2>
+            <p>This private English-language tour takes approximately 6–9 hours. Adalaj is the fifth stop, with about an hour at the stepwell; admission is included in the tour. Check current itinerary, availability and terms on Viator.</p>
+            <p>You can also visit independently: consult the <a class="source-link" href="/en/entry-fee/">entry fee guide</a> and <a class="source-link" href="/en/transport/">transport guide</a>, including the official ASI ticket portal.</p>
+            <p><strong>Affiliate disclosure:</strong> We may earn a commission if you book through this link, at no extra cost to you. Viator handles bookings and its privacy policy applies when you visit its site.</p>
+            <a class="btn" style="width:100%;min-height:48px" href="https://www.viator.com/tours/Ahmedabad/Ahmedabad-City-Tour/d24558-135633P155?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=adalajstepwell-ahmedabad-heritage" rel="sponsored">View tour on Viator</a>
+          </article>
+        </div>
+      </section>
+    )}
+
     <section class="section motif" id="facilities">
       <div class="shell"><span class="eyebrow">{t.facilities.eyebrow}</span><h2 class="section-title">{t.facilities.title}</h2><p>{t.facilities.p}</p></div>
     </section>
